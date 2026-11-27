@@ -134,5 +134,14 @@ Then open `http://<pi-ip>:5000` for the dashboard. See [robot_control/](robot_co
 | **Dileesh** | SO-101 training (ACT) · Object detection integration |
 | **Chan** | IoT design · Smart receptacles |
 
+## AI tools used
+
+We used AI assistants during this project, and we want to be open about where.
+
+- **Claude (Anthropic)** helped write and organise this repository: the README files, the setup guide, the documentation index, the repository layout, and uploading the Fusion 360 files. Commits made with Claude are marked `Co-Authored-By: Claude` in the commit history.
+- **AI chat assistants (ChatGPT and Claude)** were also used as coding helpers to explain errors, suggest fixes and review code while we developed and debugged the robot software.
+
+The team did the engineering work: choosing and assembling the hardware, building the YOLO dataset and training the model, recording the 40 demonstration episodes and training the ACT policy, integrating and testing everything on the real SO-101 arm, the gripper overload fix, and the modified gripper design in Fusion 360. We tested every AI suggestion on the robot before keeping it.
+
 ## Safety
 Operate the robot in a clear workspace and supervise all automatic motion. The dashboard's normal stop is a software request, not a safety-rated emergency stop. Check the calibration and test poses at low speed before enabling `ENABLE_BIN_MOTION=1`.
